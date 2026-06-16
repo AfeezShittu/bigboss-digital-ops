@@ -376,6 +376,144 @@
         line-height: 1.65;
       }
 
+      .project-showcase {
+        display: grid;
+        grid-template-columns: minmax(0, 0.95fr) minmax(320px, 1.05fr);
+        gap: 24px;
+        align-items: stretch;
+      }
+
+      .case-study,
+      .proof-board {
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: var(--panel);
+      }
+
+      .case-study {
+        padding: 28px;
+      }
+
+      .case-label {
+        display: inline-flex;
+        margin-bottom: 18px;
+        padding: 8px 12px;
+        border: 1px solid rgba(88, 213, 201, 0.28);
+        border-radius: 999px;
+        color: var(--accent);
+        font-size: 0.78rem;
+        font-weight: 850;
+        text-transform: uppercase;
+      }
+
+      .case-study h3 {
+        max-width: 560px;
+        font-size: clamp(1.8rem, 4vw, 3.1rem);
+        line-height: 1.05;
+      }
+
+      .case-study p {
+        margin-top: 18px;
+        color: var(--muted);
+        line-height: 1.7;
+      }
+
+      .case-list {
+        display: grid;
+        gap: 12px;
+        margin: 26px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .case-list li {
+        position: relative;
+        padding-left: 28px;
+        color: var(--soft);
+        line-height: 1.55;
+      }
+
+      .case-list li::before {
+        content: "";
+        position: absolute;
+        top: 0.7em;
+        left: 0;
+        width: 10px;
+        height: 10px;
+        border-radius: 999px;
+        background: var(--accent-2);
+      }
+
+      .results {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 10px;
+        margin-top: 28px;
+      }
+
+      .result {
+        min-height: 82px;
+        padding: 14px;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(255, 255, 255, 0.045);
+      }
+
+      .result strong {
+        display: block;
+        color: var(--text);
+        font-size: 1.15rem;
+      }
+
+      .result span {
+        display: block;
+        margin-top: 6px;
+        color: var(--muted);
+        font-size: 0.78rem;
+        font-weight: 700;
+      }
+
+      .proof-board {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+        padding: 18px;
+      }
+
+      .screenshot-slot {
+        display: flex;
+        min-height: 178px;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 18px;
+        border: 1px dashed rgba(255, 255, 255, 0.22);
+        border-radius: 8px;
+        background:
+          linear-gradient(135deg, rgba(88, 213, 201, 0.16), transparent 48%),
+          rgba(8, 11, 18, 0.68);
+      }
+
+      .screenshot-slot.wide {
+        grid-column: 1 / -1;
+      }
+
+      .screenshot-slot span {
+        color: var(--accent-2);
+        font-size: 0.76rem;
+        font-weight: 850;
+        text-transform: uppercase;
+      }
+
+      .screenshot-slot strong {
+        color: var(--text);
+        font-size: 1.15rem;
+      }
+
+      .screenshot-slot small {
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
       .tools {
         display: flex;
         flex-wrap: wrap;
@@ -445,6 +583,14 @@
           grid-template-columns: repeat(2, 1fr);
         }
 
+        .project-showcase {
+          grid-template-columns: 1fr;
+        }
+
+        .results {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
         .section-heading {
           align-items: start;
           flex-direction: column;
@@ -457,7 +603,6 @@
           align-items: flex-start;
           flex-direction: column;
         }
-
         .hero {
           padding-top: 48px;
         }
@@ -489,6 +634,11 @@
         .services {
           grid-template-columns: 1fr;
         }
+
+        .proof-board,
+        .results {
+          grid-template-columns: 1fr;
+        }
       }
     </style>
   </head>
@@ -513,6 +663,7 @@
           </p>
           <div class="actions">
             <a class="button primary" href="https://wa.me/2349131542817">Work With Me</a>
+            <a class="button" href="#projects">View Projects</a>
             <a class="button" href="#services">View Services</a>
           </div>
         </div>
@@ -594,6 +745,79 @@
               <h3>Web & Tech Setup</h3>
               <p>Landing pages, portfolio websites, and digital tool setup.</p>
             </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="projects">
+        <div class="section-inner">
+          <div class="section-heading">
+            <h2>Projects</h2>
+            <p>
+              Real work showing how digital support, content, landing pages,
+              and paid ads can help a business attract better enquiries.
+            </p>
+          </div>
+
+          <div class="project-showcase">
+            <article class="case-study">
+              <span class="case-label">Case Study 01</span>
+              <h3>Takfeef Travels - Social Media & Lead Generation</h3>
+              <p>
+                Takfeef Travels needed stronger online visibility, better
+                promotional content, and a clearer path for interested
+                customers to send enquiries through WhatsApp.
+              </p>
+
+              <ul class="case-list">
+                <li>Designed promotional graphics for travel offers.</li>
+                <li>Managed social media content and posting support.</li>
+                <li>Edited short marketing videos for online campaigns.</li>
+                <li>Built a WhatsApp-focused landing page for enquiries.</li>
+                <li>Ran Meta ad campaigns to support lead generation.</li>
+              </ul>
+
+              <div class="results" aria-label="Project results">
+                <div class="result">
+                  <strong>Reach</strong>
+                  <span>Campaign visibility</span>
+                </div>
+                <div class="result">
+                  <strong>Clicks</strong>
+                  <span>Landing page visits</span>
+                </div>
+                <div class="result">
+                  <strong>Messages</strong>
+                  <span>WhatsApp chats</span>
+                </div>
+                <div class="result">
+                  <strong>Leads</strong>
+                  <span>Interested prospects</span>
+                </div>
+                <div class="result">
+                  <strong>Enquiries</strong>
+                  <span>Customer requests</span>
+                </div>
+              </div>
+            </article>
+
+            <div class="proof-board" aria-label="Takfeef Travels screenshots">
+              <div class="screenshot-slot wide">
+                <span>Screenshot</span>
+                <strong>Meta Ads Dashboard</strong>
+                <small>Add your reach, clicks, messages, leads, and enquiries report here.</small>
+              </div>
+              <div class="screenshot-slot">
+                <span>Screenshot</span>
+                <strong>Landing Page</strong>
+                <small>Add the WhatsApp landing page preview here.</small>
+              </div>
+              <div class="screenshot-slot">
+                <span>Screenshot</span>
+                <strong>Social Posts</strong>
+                <small>Add promotional graphics or content samples here.</small>
+              </div>
+            </div>
           </div>
         </div>
       </section>
