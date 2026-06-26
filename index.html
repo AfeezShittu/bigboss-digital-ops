@@ -497,6 +497,10 @@
         grid-column: 1 / -1;
       }
 
+      .screenshot-link.wide {
+        grid-column: 1 / -1;
+      }
+
       .screenshot-slot span {
         color: var(--accent-2);
         font-size: 0.76rem;
@@ -510,6 +514,58 @@
       }
 
       .screenshot-slot small {
+        color: var(--muted);
+        line-height: 1.5;
+      }
+
+      .screenshot-link {
+        display: block;
+        min-height: 100%;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        border-radius: 8px;
+        background: rgba(8, 11, 18, 0.68);
+        transition:
+          transform 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .screenshot-link:hover {
+        transform: translateY(-3px);
+        border-color: rgba(88, 213, 201, 0.45);
+      }
+
+      .screenshot-link img {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        object-fit: cover;
+      }
+
+      .screenshot-link.tall img {
+        aspect-ratio: 4 / 5;
+        object-position: top center;
+      }
+
+      .screenshot-caption {
+        display: grid;
+        gap: 6px;
+        padding: 16px;
+      }
+
+      .screenshot-caption span {
+        color: var(--accent-2);
+        font-size: 0.76rem;
+        font-weight: 850;
+        text-transform: uppercase;
+      }
+
+      .screenshot-caption strong {
+        color: var(--text);
+        font-size: 1.1rem;
+      }
+
+      .screenshot-caption small {
         color: var(--muted);
         line-height: 1.5;
       }
@@ -779,44 +835,93 @@
 
               <div class="results" aria-label="Project results">
                 <div class="result">
-                  <strong>Reach</strong>
-                  <span>Campaign visibility</span>
+                  <strong>15,003</strong>
+                  <span>Viewers reached</span>
                 </div>
                 <div class="result">
-                  <strong>Clicks</strong>
-                  <span>Landing page visits</span>
+                  <strong>250</strong>
+                  <span>Link clicks</span>
                 </div>
                 <div class="result">
-                  <strong>Messages</strong>
-                  <span>WhatsApp chats</span>
+                  <strong>90</strong>
+                  <span>Messages started</span>
                 </div>
                 <div class="result">
-                  <strong>Leads</strong>
-                  <span>Interested prospects</span>
+                  <strong>302</strong>
+                  <span>Post engagements</span>
                 </div>
                 <div class="result">
-                  <strong>Enquiries</strong>
-                  <span>Customer requests</span>
+                  <strong>NGN21k</strong>
+                  <span>Ad spend tracked</span>
                 </div>
               </div>
             </article>
 
             <div class="proof-board" aria-label="Takfeef Travels screenshots">
-              <div class="screenshot-slot wide">
-                <span>Screenshot</span>
-                <strong>Meta Ads Dashboard</strong>
-                <small>Add your reach, clicks, messages, leads, and enquiries report here.</small>
-              </div>
-              <div class="screenshot-slot">
-                <span>Screenshot</span>
-                <strong>Landing Page</strong>
-                <small>Add the WhatsApp landing page preview here.</small>
-              </div>
-              <div class="screenshot-slot">
-                <span>Screenshot</span>
-                <strong>Social Posts</strong>
-                <small>Add promotional graphics or content samples here.</small>
-              </div>
+              <a
+                class="screenshot-link wide"
+                href="assets/takfeef-meta-ads.png"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/takfeef-meta-ads.png"
+                  alt="Takfeef Travels Meta Business Suite campaign results"
+                />
+                <span class="screenshot-caption">
+                  <span>Campaign Proof</span>
+                  <strong>Meta Ads Dashboard</strong>
+                  <small>90 messaging conversations, 15,003 viewers, and 250 link clicks.</small>
+                </span>
+              </a>
+              <a
+                class="screenshot-link"
+                href="https://takfeef-travels.vercel.app/index.html"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/takfeef-landing-page.png"
+                  alt="Takfeef Travels landing page screenshot"
+                />
+                <span class="screenshot-caption">
+                  <span>Live Project</span>
+                  <strong>Landing Page</strong>
+                  <small>View the WhatsApp-focused travel landing page.</small>
+                </span>
+              </a>
+              <a
+                class="screenshot-link tall"
+                href="assets/takfeef-social-post.jpeg"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/takfeef-social-post.jpeg"
+                  alt="Takfeef Travels Umrah promotional graphic"
+                />
+                <span class="screenshot-caption">
+                  <span>Creative Design</span>
+                  <strong>Social Post</strong>
+                  <small>Promotional graphics for the July to December Umrah offer.</small>
+                </span>
+              </a>
+              <a
+                class="screenshot-link wide"
+                href="assets/takfeef-reel.png"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <img
+                  src="assets/takfeef-reel.png"
+                  alt="Takfeef Travels reel content screenshot"
+                />
+                <span class="screenshot-caption">
+                  <span>Video Content</span>
+                  <strong>Marketing Reel</strong>
+                  <small>Short-form travel content used to support awareness and enquiries.</small>
+                </span>
+              </a>
             </div>
           </div>
         </div>
